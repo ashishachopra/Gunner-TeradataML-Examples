@@ -1,0 +1,7 @@
+SAME DATA, SAME LOGIC, JUST EXECUTING USING PYTHON, R and SQL
+
+We have 92 fraud transactions, which account for 0.14% of the dataset.
+Out of these 92 fraud transactions, 47 are of type TRANSFER, and 45 are of type CASH_OUT
+Approximately 97.83% of our fraud transactions have a transaction amount equal to oldbalanceOrig, indicating account cleanout
+About 71.74% of our fraud transactions have the recipient's old balance as zero
+The isFlaggedFraud indicator is correct only two times among our 92 fraud transactions
